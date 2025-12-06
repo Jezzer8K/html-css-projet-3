@@ -1,0 +1,190 @@
+body {
+  background-color: #e5e5e5;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 30px;
+}
+
+.Layout {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-auto-rows: 180px;
+  gap: 20px;
+  max-width: 1300px;
+  margin: auto;
+}
+
+.Box1 {
+  background-color: #fef3e8;
+  border-radius: 15px;
+  padding: 30px;
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.Box1 p {
+  font-size:2rem;
+  line-height:1.1;
+  margin-bottom: 20px;
+}
+
+.quicker {
+  color: #7b5cdb;
+  font-style: italic;
+}
+
+.Box1 img {
+  width: 60%;
+  margin-top: 15px;
+}
+.Box2 {
+  background-color: #7b5cdb;
+  border-radius: 15px;
+  padding: 30px;
+  grid-column: span 3;
+  grid-row: span 2;
+  text-align: center;
+}
+
+.Box2 h2 {
+  color: white;
+  font-size: 3.5rem;
+  margin: 10px 0;
+  font-weight: normal;
+}
+
+.Box2 img {
+  width: 200px;
+margin: 15px 0;
+}
+
+.Box2 p {
+  color: white;
+  font-size: 1.1rem;
+}
+
+.Box3 {
+  background-color: #ddd5f3;
+  border-radius: 15px;
+  padding: 30px;
+  grid-column: span 2;
+  grid-row: span 3;
+}
+
+.Box3 h3 {
+  font-size: 1.7rem;
+  margin-bottom: 20px;
+}
+
+.Box3 img {
+  width: 100%;
+  margin: 20px 0;
+}
+
+.Box3 p {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+.Box4 {
+  background-color: #ffd98f;
+  border-radius: 15px;
+  padding: 30px;
+  grid-column: span 2;
+  grid-row: span 3;
+}
+
+.Box4 p {
+  font-size: 2rem;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.Box4 img {
+  width: 100%;
+}
+
+.Box5 {
+  background-color: white;
+  border-radius: 15px;
+  padding: 25px;
+  grid-column: span 2;
+  grid-row: span 1;
+}
+
+.Box5 img {
+  width: 50%;
+  margin-bottom: 10px;
+}
+
+.Box5 p {
+  font-size: 1.1rem;
+  line-height: 1.2;
+}
+
+.Box6 {
+  background-color: #ffd98f;
+  border-radius: 15px;
+  padding: 30px;
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.Box6 p {
+  font-size: 1.7rem;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.Box6 img {
+  width: 100%;
+}
+
+.Box7 {
+  background-color: white;
+  border-radius: 15px;
+  padding: 25px;
+  grid-column: span 2;
+  grid-row: span 2;
+  text-align: center;
+}
+
+.Box7 h4 {
+  font-size: 3.5rem;
+  margin: 5px 0;
+}
+
+.Box7 p {
+  font-size: 1rem;
+  color: #666;
+  margin: 5px 0 15px 0;
+}
+
+.Box7 img {
+  width: 70%;
+}
+
+.Box8 {
+  background-color: #7b5cdb;
+  border-radius: 15px;
+  padding: 30px;
+  grid-column: span 4;
+  grid-row: span 2;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.Box8 p {
+  font-size: 2.5rem;
+  line-height: 1.1;
+  margin-bottom: 0;
+  flex: 1;
+}
+
+.Box8 img {
+  width: 45%;
+  max-width: 400px;
+}
